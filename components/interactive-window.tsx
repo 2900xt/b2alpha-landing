@@ -44,7 +44,7 @@ export function InteractiveWindow({
             aria-expanded={expanded}
             aria-label={`${label}: ${headline}`}
             className={`
-        group relative text-left w-full
+        group relative text-left w-full flex flex-col justify-start
         border border-white/15 rounded-md
         bg-black/70 backdrop-blur-sm
         p-6 sm:p-8

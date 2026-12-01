@@ -59,7 +59,7 @@ export default function Contact() {
                 Get in touch.
               </h1>
               <p className="mt-1 text-sm text-white/55 leading-relaxed">
-                Questions, partnerships, or feedback — we read everything.
+                Want access to b2alpha, or have a question about your data? Tell us a little about your team and we will get back to you.
               </p>
 
               {status === "success" ? (
@@ -83,7 +83,7 @@ export default function Contact() {
                     <Field label="Name" id="name" type="text" required placeholder="Jane Smith" />
                     <Field label="Email" id="email" type="email" required placeholder="jane@example.com" />
                   </div>
-                  <Field label="Subject" id="subject" type="text" placeholder="Partnership inquiry" />
+                  <Field label="Subject" id="subject" type="text" placeholder="Access request" />
                   <div className="flex flex-col gap-1.5">
                     <label
                       htmlFor="message"

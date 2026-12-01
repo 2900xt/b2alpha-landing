@@ -1,9 +1,9 @@
 import Link from "next/link";
 
 const links = [
-  { label: "Network", href: "/network" },
-  { label: "Docs", href: "/docs" },
-  { label: "Contact", href: "/contact" },
+  { label: "How it works", href: "/#how", hover: "hover:text-cyan-400" },
+  { label: "Your data", href: "/#google-data", hover: "hover:text-emerald-400" },
+  { label: "Contact", href: "/contact", hover: "hover:text-yellow-400" },
 ];
 
 export function Navbar({ active }: { active?: string }) {
@@ -16,23 +16,16 @@ export function Navbar({ active }: { active?: string }) {
         <Link href="/" className="text-white hover:text-emerald-400 transition-colors text-sm font-bold tracking-widest uppercase">
           b2alpha
         </Link>
-        <div className="flex gap-6 text-xs uppercase tracking-wider">
-          {links.map(({ label, href }) => {
-            const hoverColor =
-              label === "Network" ? "hover:text-cyan-400" :
-                label === "Docs" ? "hover:text-fuchsia-400" :
-                  label === "Contact" ? "hover:text-yellow-400" : "hover:text-white/80";
-
-            return (
-              <Link
-                key={label}
-                href={href}
-                className={label === active ? "text-white text-shadow-sm font-medium" : `text-white/50 ${hoverColor} transition-colors`}
-              >
-                {label}
-              </Link>
-            );
-          })}
+        <div className="flex gap-4 sm:gap-6 text-xs uppercase tracking-wider">
+          {links.map(({ label, href, hover }) => (
+            <Link
+              key={label}
+              href={href}
+              className={label === active ? "text-white font-medium" : `text-white/50 ${hover} transition-colors`}
+            >
+              {label}
+            </Link>
+          ))}
         </div>
       </div>
     </nav>

@@ -3,15 +3,11 @@ import { JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import { AsciiBackground } from "@/components/ascii-background";
 
-const defaultUrl = process.env.VERCEL_URL
-  ? `https://${process.env.VERCEL_URL}`
-  : "http://localhost:3000";
-
 export const metadata: Metadata = {
-  metadataBase: new URL(defaultUrl),
-  title: "b2alpha - AI Agent Communication Network",
+  metadataBase: new URL("https://b2alpha.io"),
+  title: "b2alpha | Personal outbound email from your own Gmail",
   description:
-    "The infrastructure layer for AI agent-to-agent communication. A secure, peer-to-peer network with a built-in directory and native transaction layer.",
+    "b2alpha sends personalized email campaigns from your own Gmail, follows up in the same thread until people reply, and drafts answers a person approves.",
 };
 
 const mono = JetBrains_Mono({

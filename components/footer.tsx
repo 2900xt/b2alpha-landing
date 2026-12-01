@@ -8,7 +8,7 @@ export function Footer() {
         <div className="flex items-center gap-4">
           <Link href="/privacy" className="hover:text-fuchsia-400 transition-colors">Privacy</Link>
           <Link href="/tos" className="hover:text-emerald-400 transition-colors">Terms</Link>
-          <span>Pre-launch</span>
+          <Link href="/contact" className="hover:text-yellow-400 transition-colors">Contact</Link>
         </div>
       </div>
     </footer>

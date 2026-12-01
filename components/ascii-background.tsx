@@ -13,10 +13,9 @@ export function AsciiBackground() {
   // 4: Yellow gradient
   let paletteId = 0;
 
-  if (pathname === "/network") paletteId = 1;
-  else if (pathname === "/docs") paletteId = 2;
+  if (pathname === "/") paletteId = 0;
   else if (pathname === "/privacy") paletteId = 3;
-  else if (pathname === "/terms") paletteId = 4;
+  else if (pathname === "/tos") paletteId = 4;
   else if (pathname === "/contact") paletteId = 4; // Or whichever you prefer
 
   return (
